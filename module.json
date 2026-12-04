@@ -1,0 +1,178 @@
+{
+  "id": "midi-qol",
+  "title": "Midi QOL (Naruto compatibility)",
+  "description": "Automates rolling weapon/spell attacks and applying damage amongst other things",
+  "version": "14.6.0.1",
+  "authors": [
+    {
+      "name": "Tim Posney",
+      "url": "https://gitlab.com/tposney",
+      "discord": "tposney#1462",
+      "twitter": "",
+      "patreon": "",
+      "gitlab": "tposney",
+      "github": "",
+      "ko-fi": "tposney",
+      "reddit": "",
+      "email": ""
+    },
+    {
+      "name": "Micheal Roth",
+      "url": "https://github.com/roth-michael",
+      "discord": "hi25114",
+      "ko-fi": "hi25114"
+    },
+    {
+      "name": "Themis",
+      "url": "https://github.com/thatlonelybugbear",
+      "discord": "thatlonelybugbear#4394",
+      "ko-fi": "thatlonelybugbear"
+    }
+  ],
+  "socket": true,
+  "scripts": [],
+  "esmodules": [
+    "midi-qol.js",
+    "naruto-save-compat.mjs"
+  ],
+  "styles": [
+    "css/styles.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0",
+          "verified": "6.0.5",
+          "maximum": "6.999"
+        }
+      },
+      {
+        "id": "n5eb",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "socketlib",
+        "type": "module"
+      },
+      {
+        "id": "lib-wrapper",
+        "type": "module"
+      },
+      {
+        "id": "dae",
+        "type": "module",
+        "compatibility": {
+          "minimum": "14.6.0"
+        }
+      }
+    ]
+  },
+  "documentTypes": {
+    "RegionBehavior": {
+      "regionActivity": {},
+      "regionLight": {}
+    },
+    "ChatMessage": {
+      "damage": {}
+    }
+  },
+  "packs": [
+    {
+      "name": "midiqol-sample-items",
+      "label": "MidiQOL Sample Items",
+      "path": "./packs/sampleitems",
+      "module": "world",
+      "type": "Item",
+      "system": "dnd5e",
+      "lang": []
+    },
+    {
+      "name": "midiqol-active-effects",
+      "label": "Midi Active Effects",
+      "path": "./packs/activeeffects",
+      "module": "world",
+      "type": "ActiveEffect",
+      "system": "dnd5e",
+      "lang": []
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Midi Samples",
+      "packs": [
+        "midiqol-sample-items",
+        "midiqol-active-effects"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "cs",
+      "name": "Češky",
+      "path": "lang/cs.json"
+    },
+    {
+      "lang": "ja",
+      "name": " 日本語",
+      "path": "lang/ja.json"
+    },
+    {
+      "lang": "ko",
+      "name": "Korean",
+      "path": "lang/ko.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "es",
+      "name": "Spanish",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italian",
+      "path": "lang/it.json"
+    },
+    {
+      "lang": "zh-tw",
+      "name": "正體中文",
+      "path": "lang/zh-tw.json"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.368",
+    "verified": "14.368",
+    "maximum": "14.999"
+  },
+  "bugs": "https://gitlab.com/tposney/midi-qol/-/issues",
+  "flags": {
+    "allowBugReporter": true
+  },
+  "url": "https://github.com/direbun/Midi-Naruto",
+  "manifest": "https://raw.githubusercontent.com/direbun/Midi-Naruto/main/module.json",
+  "download": "https://raw.githubusercontent.com/direbun/Midi-Naruto/refs/tags/v14.6.0.1/midi-naruto.zip",
+  "changelog": "https://gitlab.com/tposney/midi-qol/raw/dnd6/Changelog.md"
+}
